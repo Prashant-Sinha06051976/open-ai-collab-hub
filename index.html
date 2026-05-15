@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Open AI Collaboration Hub</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Open AI Collaboration Hub</h1>
+      <p>Run multiple free AI models together in one interface.</p>
+    </header>
+
+    <section class="settings">
+      <input type="password" id="apiKey" placeholder="Enter OpenRouter API Key"/>
+      <button id="saveKey">Save Key</button>
+
+      <select id="mode">
+        <option value="parallel">Parallel Responses</option>
+        <option value="debate">AI Debate Mode</option>
+      </select>
+    </section>
+
+    <section class="models">
+      <label><input type="checkbox" value="deepseek/deepseek-r1:free" checked/> DeepSeek R1</label>
+      <label><input type="checkbox" value="meta-llama/llama-3.3-70b-instruct:free" checked/> Llama 3.3</label>
+      <label><input type="checkbox" value="qwen/qwen-2.5-72b-instruct:free" checked/> Qwen 2.5</label>
+      <label><input type="checkbox" value="mistralai/mistral-7b-instruct:free" checked/> Mistral 7B</label>
+    </section>
+
+    <section class="chat-box">
+      <textarea id="prompt" placeholder="Ask anything..."></textarea>
+      <button id="runBtn">Run AI Collaboration</button>
+    </section>
+
+    <section id="results"></section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

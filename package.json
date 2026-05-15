@@ -1,0 +1,8 @@
+{
+  "name": "open-ai-collab-hub",
+  "version": "1.0.0",
+  "description": "Multi AI Collaboration Project",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
